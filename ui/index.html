@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0B1222">
+  <meta name="description" content="Create your Garmin Connect year in review with activity totals, running and cycling highlights, and shareable recap cards.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <title>Garmin Wrapped: Your Garmin Connect Year in Review | MINI WATT</title>
+  <link rel="canonical" href="https://garmin-wrapped.miniwatt.app/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Garmin Wrapped: Your Garmin Connect Year in Review">
+  <meta property="og:description" content="Your activities, running and cycling highlights, and year-to-date totals in shareable story cards.">
+  <meta property="og:url" content="https://garmin-wrapped.miniwatt.app/">
+  <meta property="og:site_name" content="MINI WATT">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:image" content="https://garmin-wrapped.miniwatt.app/social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Your Garmin year, wrapped. Three Garmin Wrapped story cards (hiking, running and cycling) drawn in glowing dots, by MINI WATT.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Garmin Wrapped: Your Garmin Connect Year in Review">
+  <meta name="twitter:description" content="Turn your Garmin Connect activities into a personal year in review with sport highlights and shareable story cards.">
+  <meta name="twitter:image" content="https://garmin-wrapped.miniwatt.app/social-preview.jpg">
+  <meta name="twitter:image:alt" content="Your Garmin year, wrapped. Three Garmin Wrapped story cards (hiking, running and cycling) drawn in glowing dots, by MINI WATT.">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://miniwatt.app/#organization",
+          "name": "MINI WATT",
+          "url": "https://miniwatt.app/"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://garmin-wrapped.miniwatt.app/#website",
+          "url": "https://garmin-wrapped.miniwatt.app/",
+          "name": "Garmin Wrapped",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://miniwatt.app/#organization" }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://garmin-wrapped.miniwatt.app/#app",
+          "url": "https://garmin-wrapped.miniwatt.app/",
+          "name": "Garmin Wrapped",
+          "description": "Create a personal Garmin Connect year in review with year-to-date activity totals, sport highlights and downloadable story cards.",
+          "applicationCategory": "HealthApplication",
+          "operatingSystem": "Any",
+          "browserRequirements": "Requires JavaScript and a modern web browser.",
+          "inLanguage": "en",
+          "image": "https://garmin-wrapped.miniwatt.app/social-preview.jpg",
+          "featureList": ["Year-to-date activity recap", "Running and cycling highlights", "1080 × 1920 PNG story cards and looping MP4 videos"],
+          "publisher": { "@id": "https://miniwatt.app/#organization" },
+          "isPartOf": { "@id": "https://garmin-wrapped.miniwatt.app/#website" }
+        }
+      ]
+    }
+  </script>
+  <link rel="preload" href="assets/fonts/sora-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="stylesheet" href="recap.css">
+  <link rel="stylesheet" href="screens.css">
+  <script src="key-store.js"></script>
+  <script src="entry-field.js"></script>
+  <script src="entry-intro.js"></script>
+</head>
+<body class="onboarding-active">
+  <canvas id="entry-field" class="gw-field" aria-hidden="true"></canvas>
+  <div id="entry-intro" class="gw-intro" role="region" aria-label="Your Garmin Wrapped intro" hidden>
+    <div class="gw-intro-top"><span class="gw-wordmark">GARMIN WRAPPED</span><button id="intro-skip" class="gw-text-btn" type="button">Skip intro <svg class="gw-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/></svg></button></div>
+    <div class="gw-intro-scene gw-intro-one" aria-hidden="true">
+      <p class="gw-kicker">Every effort. All yours.</p>
+      <p class="gw-display"><span class="gw-line"><span>Your Garmin,</span></span><span class="gw-line"><span>wrapped<i>.</i></span></span></p>
+      <p class="gw-lede">A little perspective on a lot of effort.</p>
+    </div>
+    <div class="gw-intro-scene gw-intro-two" aria-hidden="true">
+      <p class="gw-kicker">The early starts. The extra miles.</p>
+      <p class="gw-display"><span class="gw-line"><span>One dot</span></span><span class="gw-line"><span>per activity<i>.</i></span></span></p>
+      <p class="gw-lede">All that movement. One year. Yours.</p>
+    </div>
+    <div class="gw-intro-scene gw-intro-three" aria-hidden="true">
+      <p class="gw-kicker gw-accent">Before you start</p>
+      <p class="gw-display"><span class="gw-line"><span>Your key.</span></span><span class="gw-line"><span>Your device<i>.</i></span></span></p>
+      <p class="gw-lede">Tick “Remember my key” and it stays in this browser, so next time you skip the search. It never lands on our servers.</p>
+      <ul class="gw-intro-tags"><li style="--c:#6FA8FF">No analytics</li><li style="--c:#FF79B0">No tracking</li><li style="--c:#7FE0A8">No ads</li></ul>
+    </div>
+    <div id="intro-orb" class="gw-intro-orb" aria-hidden="true"></div>
+    <div class="gw-intro-bottom" aria-hidden="true">
+      <span class="gw-credit">a <b>MINI WATT</b> product <svg class="gw-bolt" viewBox="0 0 10 12"><path d="M6 0 0 7h4l-1 5 6-7H5z"/></svg></span>
+      <ol class="gw-intro-progress"><li><i><b></b></i>01 · The effort</li><li><i><b></b></i>02 · The year</li><li><i><b></b></i>03 · Your key</li></ol>
+    </div>
+  </div>
+  <main class="onboarding gw-entry" id="onboarding" aria-label="Your Garmin year, wrapped">
+    <header class="gw-header">
+      <div class="brand"><a class="brand-name" href="#connect" aria-label="Garmin Wrapped home">GARMIN WRAPPED</a><a class="brand-product product-credit" href="https://miniwatt.app/?utm_source=garmin_wrapped&amp;utm_medium=referral&amp;utm_campaign=product_credit&amp;utm_content=header" target="_blank" rel="noopener noreferrer">a <strong>MINI WATT</strong> product <svg class="gw-bolt" viewBox="0 0 10 12" aria-hidden="true"><path d="M6 0 0 7h4l-1 5 6-7H5z"/></svg><span class="sr-only"> (opens in a new tab)</span></a></div>
+      <span class="gw-kicker gw-edition" id="entry-edition">Your year in review</span>
+    </header>
+    <div id="connect-screen" class="gw-connect">
+      <section class="gw-panel connect-panel" aria-labelledby="connect-title">
+        <p class="gw-kicker gw-reveal" id="connect-kicker">A little perspective on a lot of effort.</p>
+        <h1 id="connect-title" class="gw-display" tabindex="-1"><span class="gw-line"><span>Make it</span></span><span class="gw-line"><span>yours<i>.</i></span></span></h1>
+        <p class="gw-lede gw-reveal">Your sports. Your highlights. Your year, one dot per activity.</p>
+        <button id="connect-open" class="gw-btn gw-btn-primary gw-connect-cta gw-reveal" type="button" aria-haspopup="dialog" aria-controls="connect-dialog">Build my recap <svg class="gw-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button>
+        <div class="gw-privacy entry-privacy gw-reveal">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></svg>
+          <div><p class="gw-kicker">Private by design</p><span>Your key goes to Garmin through our server and is never stored there. Your recap stays on your device. No analytics, no tracking, no ads.</span> <button type="button" id="privacy-open" class="gw-link">Data &amp; privacy</button></div>
+        </div>
+        <noscript><p class="noscript">Enable JavaScript to build your recap<!--dev-only--> or try the demo. No account is needed for the demo<!--/dev-only-->.</p></noscript>
+      </section>
+      <section class="gw-art" aria-label="One dot per activity">
+        <p class="gw-kicker gw-art-label">One dot per activity · sample year</p>
+        <div id="connect-orb" class="gw-orb" aria-hidden="true"></div>
+        <div class="gw-reel" aria-hidden="true"><p class="gw-kicker gw-reel-label" id="reel-label">Running · one dot per run</p><div class="gw-reel-steps" id="reel-steps"></div></div>
+        <button type="button" id="entry-motion" class="gw-motion" aria-label="Pause homepage animation" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><g class="gw-pause-icon"><path d="M5.5 3.5v9M10.5 3.5v9"/></g><path class="gw-play-icon" d="m5 3 8 5-8 5Z"/></svg></button>
+      </section>
+    </div>
+    <section id="loading-screen" class="gw-loading" aria-labelledby="loading-title" hidden>
+      <div class="gw-loading-copy">
+        <p class="gw-kicker gw-accent" id="loading-kicker">02 · Finding the highlights</p>
+        <h1 id="loading-title" class="gw-display" tabindex="-1"><span class="gw-line"><span id="loading-line-one">Good things</span></span><span class="gw-line"><span><span id="loading-line-two">take motion</span><i>.</i></span></span></h1>
+        <p class="gw-count"><span id="loading-count">0</span> <span id="loading-count-label" class="gw-kicker">activities found</span></p>
+        <ol id="loading-steps" class="gw-steps" aria-label="Import progress"></ol>
+        <p class="gw-status" role="status" aria-live="polite"><span id="loading-status">Getting the example ready…</span></p>
+        <button id="loading-retry" class="gw-btn gw-btn-primary" hidden>Try again ↗</button>
+      </div>
+      <div class="gw-loading-art"><div id="loading-orb" class="gw-orb" aria-hidden="true"></div></div>
+      <div class="gw-loading-bottom">
+        <div class="gw-meter" aria-hidden="true"><span id="loading-meter"></span></div>
+        <div class="gw-loading-row"><span id="loading-mode" class="gw-kicker">Fictional data · demo preview</span><div><button id="loading-pause" class="gw-text-btn" aria-pressed="false">Pause motion</button><button id="loading-cancel" class="gw-text-btn">Back</button></div></div>
+      </div>
+    </section>
+    <footer class="gw-footer entry-footer" id="entry-footer">
+      <span>Independent. Not affiliated with Garmin. <a class="gw-footer-link" href="/privacy.html" target="_blank" rel="noopener">Privacy &amp; cookies<span class="sr-only"> (opens in a new tab)</span></a></span>
+      <details class="entry-about">
+        <summary>A little more info <svg class="gw-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <div class="recap-faq">
+          <h2 class="sr-only">About your Garmin recap</h2>
+          <details><summary>What is Garmin Wrapped?</summary><p>A colourful year in review made from your Garmin Connect activities. An independent MINI WATT project. Save your favourite stories as 1080 × 1920 PNG cards or short looping videos.</p></details>
+          <details><summary>Can I see my Garmin year in review before December?</summary><p>Yes. Your recap covers the current year so far, in your device’s time zone. Only highlights supported by your recorded data appear.</p></details>
+          <details><summary>Is everything processed locally?</summary><p>Your recap is built and kept in this tab’s memory. The Garmin import passes securely through this site’s server; your key and activity data are not saved on our servers. If you tick “Remember my key”, the key is kept in this browser only. Refreshing or closing the tab clears your recap. Downloaded cards stay on your device. No analytics, tracking or ads.</p></details>
+        </div>
+      </details>
+    </footer>
+  </main>
+  <dialog id="connect-dialog" class="gw-dialog gw-connect-dialog" aria-labelledby="connect-dialog-title">
+    <div class="gw-dialog-head"><div><p class="gw-kicker gw-accent">Your year, your story</p><h2 id="connect-dialog-title" class="gw-dialog-title">Let’s build<br>your recap<i>.</i></h2></div><button id="close-connect" class="gw-close" type="button" aria-label="Close recap form"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+    <p class="gw-dialog-intro">Start with your Garmin Personal API key.</p>
+        <form id="api-form" class="gw-form" novalidate>
+          <label for="api-key" class="gw-kicker">Garmin personal API key</label>
+          <div class="key-field"><input id="api-key" type="password" placeholder="Paste your key here" autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="key-note key-error"><button type="button" id="toggle-key" aria-label="Show API key" aria-pressed="false">Show</button></div>
+          <p id="key-saved" class="key-saved" hidden><span>Key saved on this device</span><button type="button" id="forget-key" class="gw-link">Forget key</button></p>
+          <p id="key-forgotten" class="help-preview-note key-forgotten" role="status" hidden></p>
+          <p id="key-error" class="key-error" role="alert"></p>
+          <button type="button" class="gw-link key-help" id="key-help" aria-haspopup="dialog">Where do I find my key? <svg class="gw-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/></svg></button>
+          <div class="gw-remember">
+            <input id="remember-key" class="gw-check" type="checkbox" aria-describedby="remember-hint">
+            <div><label for="remember-key">Remember my key on this device</label><p id="remember-hint">Only in this browser, never on our servers.</p></div>
+          </div>
+          <p class="gw-consent" id="health-consent">By selecting <b>Build my recap</b>, you agree that we fetch your Garmin activities and health data (steps, sleep, heart rate, HRV) to build it. Nothing is kept on our servers. <a href="/privacy.html" target="_blank" rel="noopener">Privacy policy<span class="sr-only"> (opens in a new tab)</span></a></p>
+          <div class="gw-actions">
+            <button class="gw-btn gw-btn-primary connect-submit" type="submit" aria-describedby="health-consent">Build my recap <svg class="gw-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button>
+            <!--dev-only--><button class="gw-btn gw-btn-ghost demo-link" id="demo-start" type="button">Try the demo</button><!--/dev-only-->
+          </div>
+          <!--dev-only--><p class="gw-note demo-caption">No key needed for the demo. Fictional data, real good stories.</p><!--/dev-only-->
+          <p id="key-note" class="sr-only">Your key passes securely through this site’s server to Garmin and is never saved there. It is kept in this browser only if you choose to remember it. Your recap stays in this tab’s memory.</p>
+        </form>
+  </dialog>
+  <dialog id="key-help-dialog" class="gw-dialog gw-help" aria-labelledby="key-help-title">
+    <div class="gw-dialog-head"><div><p class="gw-kicker gw-accent">Garmin Connect · Personal API</p><h2 id="key-help-title" class="gw-dialog-title">Your key.<br>Your start line<i>.</i></h2></div><button id="close-key-help" class="gw-close" aria-label="Close API key help"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+    <p class="gw-dialog-intro">Get your Personal API key on the Garmin Connect website. Use your own account’s key, not your Garmin password.</p>
+    <a class="gw-btn gw-btn-primary garmin-key-link" href="https://connect.garmin.com/app/settings/personalApiToken" target="_blank" rel="noopener noreferrer">Open Garmin’s key page <svg class="gw-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M7 5h12v12"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+    <ol class="gw-help-steps">
+      <li><div class="gw-step-mark" aria-hidden="true"><span>01</span><span class="gw-step-dots" data-lit="1"><i></i><i></i><i></i></span></div><div><h3>Sign in to Garmin Connect</h3><p>The link opens <strong>Settings → Personal API Key</strong> in your browser. Sign in if prompted.</p></div></li>
+      <li><div class="gw-step-mark" aria-hidden="true"><span>02</span><span class="gw-step-dots" data-lit="2"><i></i><i></i><i></i></span></div><div><h3>Create your key</h3><p>Select <strong>Create Key</strong>, review Garmin’s terms and accept if you agree. Choose an expiry (30, 90 or 180 days, or one year), then select <strong>Create</strong>.</p></div></li>
+      <li><div class="gw-step-mark" aria-hidden="true"><span>03</span><span class="gw-step-dots" data-lit="3"><i></i><i></i><i></i></span></div><div><h3>Copy it before you leave</h3><p>Garmin shows the key <strong>only once</strong>. Copy it and keep it somewhere secure, then select <strong>Done</strong>. The field here is for that Personal API key.</p></div></li>
+    </ol>
+    <details class="gw-trouble key-troubleshooting"><summary>Lost, expired or deleted your key? <svg class="gw-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Return to Garmin’s key page to create a replacement. If you lost an existing key, delete it first. Deleting a key also disables its access tokens.</p></details>
+    <div class="gw-dialog-foot">
+      <a class="gw-source" href="https://developer.garmin.com/gc-developer-program/personal/personal-faq/" target="_blank" rel="noopener noreferrer">Instructions from Garmin’s official Personal API FAQ ↗<span class="sr-only"> (opens in a new tab)</span></a>
+      <div class="gw-actions"><!--dev-only--><button id="help-demo" class="gw-btn gw-btn-ghost">Try the demo</button><!--/dev-only--><button id="help-done" class="gw-btn gw-btn-primary">I’ve got my key</button></div>
+    </div>
+    <p class="gw-fine help-preview-note">Use only your own Garmin account’s key.<!--dev-only--> The demo needs no key and uses fictional data.<!--/dev-only--> Garmin Wrapped is an independent MINI WATT project, not affiliated with Garmin.</p>
+  </dialog>
+  <main class="story" hidden inert id="story" aria-label="Your year in motion">
+    <canvas id="backdrop" aria-hidden="true"></canvas>
+    <canvas id="poster" aria-hidden="true"></canvas>
+    <div id="card-actions" class="card-actions mw-promo" hidden><div id="mini-watt-offer" hidden><div class="mw-copy"><p class="mw-brand"><svg class="mw-bolt" viewBox="0 0 10 12" aria-hidden="true"><path d="M6 0 0 7h4l-1 5 6-7H5z"/></svg>MINI WATT</p><h2 class="mw-title">Keep riding <span>indoors.</span></h2><p class="mw-lede">Put your bike on a smart trainer. Ride workouts and real routes.</p></div><div class="mw-art"><div class="mw-rider"><img class="mw-halftone" src="/assets/miniwatt-halftone.svg" alt="" aria-hidden="true"><img class="mw-photo" src="/assets/miniwatt-rider.webp" alt="A rider pedalling a road bike mounted on a smart trainer" width="600" height="950" decoding="async"><span class="mw-trail" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div></div><div class="mw-chips" aria-hidden="true"><div class="mw-chip"><span class="mw-chip-icon is-bolt"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M6 0 0 7h4l-1 5 6-7H5z"/></svg></span><span class="mw-chip-text"><span class="mw-chip-label">Power</span><span class="mw-chip-value"><span id="mw-power">248</span> <small>W</small></span></span></div><div class="mw-chip"><span class="mw-chip-icon"><svg viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 18v-6M8 18V6M13 18V9M18 18V3"/></svg></span><span class="mw-chip-text"><span class="mw-chip-label">Next interval</span><span class="mw-chip-value"><span id="mw-next">280</span> W <small class="mw-hi">in <span id="mw-countdown">0:42</span></small></span></span></div><div class="mw-chip mw-chip-gradient"><span class="mw-chip-icon"><svg viewBox="0 0 21 21" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18c3 0 3-5 6-5s3 3 6 3 3-7 3-10"/></svg></span><span class="mw-chip-text"><span class="mw-chip-label">Gradient</span><span class="mw-chip-value">7.2 <small>%</small></span></span></div></div><p class="mw-sticker" aria-hidden="true"><span>14 days</span><b>Free</b></p><div class="mw-action"><a class="mini-watt-cta" href="https://www.miniwatt.app/download?utm_source=garmin_wrapped&amp;utm_medium=referral&amp;utm_campaign=cycling_promotion&amp;utm_content=recap_cta" target="_blank" rel="noopener noreferrer"><span>Try MINI WATT free</span><span class="mw-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg></span><span class="sr-only"> (opens in a new tab)</span></a><p class="mini-watt-details"><span class="sr-only">14 days free. </span>Then <b>$1.99/month</b> · Mac + Windows<br>Works with any Bluetooth FTMS smart trainer</p></div></div></div>
+    <div id="share-prompt" class="share-prompt" role="region" aria-label="Share your year" hidden><div class="share-prompt-copy"><strong>Share your year</strong></div><button id="finale-share" class="share-prompt-button" type="button">Share</button><button id="share-prompt-close" class="share-prompt-close" type="button" aria-label="Dismiss"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <div class="story-chrome">
+      <header>
+        <div class="brand"><a class="brand-name" href="#cover" aria-label="Garmin Wrapped back to the cover">GARMIN WRAPPED</a><a class="brand-product product-credit" href="https://miniwatt.app/?utm_source=garmin_wrapped&amp;utm_medium=referral&amp;utm_campaign=product_credit&amp;utm_content=header" target="_blank" rel="noopener noreferrer">a <strong>MINI WATT</strong> product <span aria-hidden="true">⚡️ ↗</span><span class="sr-only"> (opens in a new tab)</span></a></div>
+        <div class="edition"><span>YOUR YEAR</span><span id="edition-year"></span></div>
+        <button class="icon-button menu-button" id="chapters-button" aria-label="Choose a story" aria-expanded="false" aria-controls="chapters-dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+        <button class="icon-button share-icon" id="share-icon" type="button" aria-label="Share this card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 14V3M7.5 7.5 12 3l4.5 4.5"/><path d="M5 11v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8"/></svg></button>
+      </header>
+      <div class="progress" id="progress" aria-hidden="true"></div>
+      <div class="chapter-label"><span id="position"></span><span id="chapter-name"></span><span id="chapter-key" class="chapter-key" hidden></span></div>
+      <section class="sr-only" aria-live="polite" aria-atomic="true"><h1 id="story-title">Your year in motion</h1><p id="story-description"></p></section>
+      <footer>
+        <div class="footer-top"><div class="footer-copy"><p id="caption"></p><p id="dot-key" class="dot-key" hidden></p></div><button id="advance" class="advance" aria-label="Next story"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button></div>
+        <div class="footer-bottom"><span class="demo-label"></span><a class="footer-credit product-credit" href="https://miniwatt.app/?utm_source=garmin_wrapped&amp;utm_medium=referral&amp;utm_campaign=product_credit&amp;utm_content=footer" target="_blank" rel="noopener noreferrer">a <strong>MINI WATT</strong> product <span aria-hidden="true">⚡️ ↗</span><span class="sr-only"> (opens in a new tab)</span></a><div class="footer-actions"><button id="back" class="text-button" aria-label="Previous story">Back</button><button id="motion" class="text-button" aria-pressed="false">Pause</button><button id="share" class="text-button">Share card <span aria-hidden="true">↗</span></button></div></div>
+      </footer>
+    </div>
+  </main>
+  <dialog id="chapters-dialog" class="dark-dialog gw-dialog gw-sheet gw-chapters" aria-labelledby="chapter-dialog-title">
+    <div class="gw-dialog-head"><div><p class="gw-kicker gw-accent">The whole picture</p><h2 id="chapter-dialog-title" class="gw-dialog-title">Every chapter<i>.</i></h2></div><div class="gw-head-actions"><button id="chapters-share" class="gw-btn gw-btn-primary gw-btn-sm" type="button">Share your year</button><button id="close-chapters" class="gw-close" aria-label="Close chapters"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div></div>
+    <div class="library-controls"><select id="library-mode" aria-label="Story collection"><option value="recap">The example recap</option><option value="library">Design library · 184 concepts + dot previews</option></select><select id="story-group" aria-label="Sport or health category" hidden><option value="">All sports & health</option></select><input id="story-search" type="search" placeholder="Find a story…" aria-label="Search stories"></div>
+    <p id="library-count" class="dialog-note"></p>
+    <div class="chapter-grid" id="chapter-grid"></div>
+    <button id="more-stories" class="gw-btn gw-btn-ghost">Show more stories ↓</button>
+    <div class="gw-chapters-foot">
+      <p class="dialog-note">The design library contains 184 concepts and previews of all 89 dot designs with two fictional sample years. Your recap includes only supported, verified stories. Missing records never become zeros.</p>
+      <div><button id="recap-details" class="gw-link" type="button">Activity breakdown, coverage &amp; privacy ↗</button><button id="restart-onboarding" class="gw-link gw-danger" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>Clear my data &amp; start again</button></div>
+    </div>
+  </dialog>
+  <dialog id="share-dialog" class="dark-dialog gw-dialog gw-sheet gw-share" aria-labelledby="share-title">
+    <div class="gw-share-top"><button type="button" id="share-back" class="gw-text-btn"><svg class="gw-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4M11 5l-7 7 7 7"/></svg>Back to your recap</button><span class="gw-kicker">Take it with you</span><button id="close-share" class="gw-close" aria-label="Close share preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+    <div class="share-layout">
+      <div class="share-preview-panel"><div id="share-preview-frame" class="share-preview-frame" aria-busy="false"><span class="share-rendering" role="status">Making your card…</span><img id="share-preview" alt="Preview of your selected share card"><video id="share-video" muted loop playsinline hidden></video><div id="share-progress" class="share-progress" role="progressbar" aria-label="Making your video" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" hidden><span class="share-progress-label">Making your video</span><span class="share-progress-track"><span id="share-progress-bar"></span></span></div></div><div id="share-format" class="share-format" role="group" aria-label="Share as" hidden><button type="button" data-format="image" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><circle cx="12" cy="11" r="3"/></svg>Image</button><button type="button" data-format="video" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M10 8.5v7l6-3.5z"/></svg>Video</button></div><p class="share-note">1080 × 1920</p></div>
+      <div class="share-settings">
+        <h2 id="share-title" class="gw-dialog-title">Your year.<br>Your pick<i>.</i></h2>
+        <fieldset class="share-choice"><legend>01 · Choose a card</legend><p id="share-card-count" class="share-hint"></p><div id="share-cards" class="share-cards" role="group" aria-label="Cards from your recap"></div></fieldset>
+        <fieldset class="share-choice"><legend>02 · Make it yours</legend><div id="share-colors" class="share-colors" role="group" aria-label="Card colors"></div></fieldset>
+        <div class="share-save">
+          <p class="gw-kicker gw-accent">03 · Send it</p>
+          <p id="share-selection" aria-live="polite"></p>
+          <div class="gw-actions"><button id="download" class="gw-btn gw-btn-primary" disabled>Download <span id="download-kind">PNG</span> <svg class="gw-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v14M5 12l7 7 7-7"/></svg></button><button id="native-share" class="gw-btn gw-btn-ghost" hidden>Share to another app ↗</button></div>
+          <p id="share-error" role="status"></p>
+          <p id="share-saved" class="gw-saved" role="status"></p>
+          <p class="gw-fine">No names, Garmin identifiers or precise locations are exported. Downloaded cards stay on your device.</p>
+        </div>
+      </div>
+    </div>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="privacy-dialog" class="gw-dialog gw-privacy-dialog" aria-labelledby="privacy-title">
+    <div class="gw-dialog-head"><div><p class="gw-kicker gw-accent">Data &amp; privacy</p><h2 id="privacy-title" class="gw-dialog-title">Your data.<br>Your call<i>.</i></h2></div><button id="close-privacy" class="gw-close" aria-label="Close privacy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+    <div class="privacy-copy">
+      <p class="gw-dialog-intro">Garmin Wrapped is an independent MINI WATT project. Each visitor connects only their own Garmin account using their own Personal API key. Garmin Wrapped is not affiliated with or endorsed by Garmin.</p>
+      <div class="gw-privacy-grid">
+        <section style="--c:#FFB35C"><h3>Your key</h3><p>Your key is exchanged with Garmin by this site’s server over HTTPS and never stored there. If you tick “Remember my key”, it is kept in this browser’s storage until you select Forget key or Clear my data. A secure, encrypted connection cookie expires after 20 minutes and is cleared when the import finishes or you disconnect. Tabs in the same browser share a connection cookie; import one account at a time.</p></section>
+        <section style="--c:#6FA8FF"><h3>Your recap</h3><p>The recap lives only in this tab’s memory. Refreshing or closing the tab removes it. “Clear my data” removes the recap, export preview, connection cookie and any remembered key. Downloaded images and videos, and shares you send, remain on your device or in the receiving app.</p></section>
+        <section style="--c:#FF6B7A"><h3>Health cards</h3><p>With your consent when you build your recap, daily steps, floors climbed, sleep, heart rate and overnight HRV are included when available. Sharing any health card requires a separate confirmation for that card. Exports contain only the shown metric and approved copy: no names, Garmin identifiers, source references, or precise locations.</p></section>
+        <section style="--c:#7FE0A8"><h3>Coverage</h3><p>Activity dates use your automatically detected device time zone. Distances follow your Garmin Connect unit setting: kilometres for metric, miles for statute. Daily wellness, sleep and HRV use Garmin’s recorded calendar days. Missing measurements are omitted. A complete API import means all pages returned for the requested date window; it cannot establish that Garmin holds every activity you performed.</p></section>
+      </div>
+      <p class="gw-fine">Application error logs contain request IDs, route names, error codes, and timings only. Cloudflare hosts this app and processes connection information, including IP addresses, to deliver it and limit requests. No analytics, advertising or tracking cookies or scripts are used. Fonts are served directly by this app; no third-party font requests are made. Disconnecting does not revoke your Garmin key. You can revoke it on <a href="https://connect.garmin.com/app/settings/personalApiToken" target="_blank" rel="noopener noreferrer">Garmin’s key page</a>. Full details, including your rights: <a href="/privacy.html" target="_blank" rel="noopener">Privacy &amp; cookies<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+      <div id="coverage-details"></div>
+    </div>
+    <div class="gw-actions gw-dialog-actions"><button id="privacy-clear" class="gw-btn gw-btn-primary">Clear my data &amp; disconnect</button><button id="privacy-done" class="gw-btn gw-btn-ghost" type="button">Done</button></div>
+  </dialog>
+  <dialog id="health-share-dialog" class="dark-dialog gw-dialog gw-health" aria-labelledby="health-share-title" aria-describedby="health-share-note">
+    <div class="gw-health-grid">
+      <img id="health-share-preview" alt="" width="216" height="384">
+      <div>
+        <p class="gw-kicker gw-warm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Health card · asks before sharing</p>
+        <h2 id="health-share-title" class="gw-dialog-title">Share this<br>health card<i>?</i></h2>
+        <p id="health-share-description" class="gw-strong"></p>
+        <p id="health-share-note" class="gw-dialog-intro">It may reveal personal health information. Only this card’s metric and caption will be included. You decide where it goes.</p>
+        <div class="consent-actions gw-actions"><button id="health-share-cancel" class="gw-btn gw-btn-ghost">Keep it private</button><button id="health-share-confirm" class="gw-btn gw-btn-primary">Allow this card’s export</button></div>
+        <p class="gw-fine">Permission covers this one card. Every other health card asks again.</p>
+      </div>
+    </div>
+  </dialog>
+  <script type="module" src="onboarding.mjs"></script>
+</body>
+</html>
